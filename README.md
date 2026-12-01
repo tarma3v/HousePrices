@@ -134,6 +134,13 @@ bash scripts/run_baseline.sh
 
 Среди всех проверенных вариантов наименьшую ошибку дала линейная регрессия без `LotFrontage` (0.15501). Этот вариант выбран по результатам тех же пяти фолдов. [Полная таблица и график абляций](notebooks/baseline_ablations.ipynb).
 
+## ДЗ3. Ошибки и устойчивость
+
+Разобрал 1 241 валидационный прогноз линейной регрессии без `LotFrontage`. У обычных продаж log-RMSE равен 0.1290, 
+а у `Partial` 0.2553. У домов больше 2 452 кв. футов жилой площади ошибка составила 0.3198, у остальных — 0.1422. 
+При смене seed фолдов с 42 на 43 средний log-RMSE изменился с 0.1550 до 0.1536.
+[Примеры ошибок, таблицы и график](notebooks/baseline_ablations.ipynb)
+
 ## Источники и вклад
 
 Данные и расшифровки полей взял из соревнования Kaggle *House Prices - Advanced Regression Techniques*. [Страница данных](https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques/data).
